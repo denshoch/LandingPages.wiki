@@ -12,6 +12,7 @@
 - [針とら - あまのじゃくの飼い方](http://how-to-keep-amanojaku.tumblr.com/)
 - [針とら - オレのバイクは対人恐怖症](http://anthrophobia-bike.tumblr.com/)
 - [檜原まり子 - 愛しの人狼 情熱の月暦 コミックバージョン](http://enjugroup.tumblr.com/)
+- [鷹野 凌 - これもうきっとGoogle+ガイドブック](http://googleplus-guide.tumblr.com/)
 - [倉下忠憲 - アリスの物語](http://alice.rashita.net/)
 - [倉下忠憲 - コンビニ店長のオシゴト 〜個性的なお店の作り方〜](http://conveniencestorebook.tumblr.com/)
 - [倉下忠憲 - Fount of Word -α-](http://fountofword01.tumblr.com/)
