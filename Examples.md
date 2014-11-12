@@ -2,6 +2,7 @@
 
 # Narrative
 
+- [ヘリベマルヲ - ガラスの泡](http://the-glass-bubble.tumblr.com/) ※開発中バージョン
 - [晴海まどか - 明日が雨でも晴れでも](http://suny-or-rainy.tumblr.com/)
 - [晴海まどか - よもやまクラブシリーズ](http://yomoyamaclub.tumblr.com/)
 - [オスカー・ワイルド、結城浩 - 幸福の王子](http://prince.textfile.org/)
