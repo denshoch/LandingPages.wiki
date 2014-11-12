@@ -30,4 +30,5 @@
 - [くみた柑 - 今度君に逢えたら](http://kon-kimi.tumblr.com/)
 - [犬子蓮木 - 白く汚れて冷たく綺麗な](http://white-rage.tumblr.com/)
 - [詩想舎 - 情報note｜知のパラダイムシフト 2014年11月二号](http://note141102.tumblr.com/)
+- [新湊まさみ - ものがたり歳時記【2](http://omimi033.tumblr.com/)
 - [佐山 一郎、佐山 真理子 - 「花子とアン」のふるさとから](http://hanako.sayamaichiro.com/)
