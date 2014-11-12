@@ -24,6 +24,8 @@
 - [林智彦 - 出版大復活](http://shuppan-fukkatsu.info/)
 - [まえぞう、他 - ショートショートアンソロジー モザイク](http://donut-lp01.tumblr.com/)
 - [マキセ ヒロシ - アリアリ・データタワー](http://datatower.tumblr.com/)
+- [初瀬明生 - Fと成りうる者](http://fnariuru.tumblr.com/)
 - [初瀬明生 - 止まない霧](http://yamanaikiri.tumblr.com/)
 - [くみた柑 - 今度君に逢えたら](http://kon-kimi.tumblr.com/)
 - [犬子蓮木 - 白く汚れて冷たく綺麗な](http://white-rage.tumblr.com/)
+- [詩想舎 - 情報note｜知のパラダイムシフト 2014年11月二号](http://note141102.tumblr.com/)
