@@ -18,6 +18,7 @@
 - [澤俊之 - 440Hz:B-side Track02](http://440hz-bside-track02.tumblr.com/)
 - [王木亡一朗 - kappa](http://kappaouki.tumblr.com/)
 - [稲垣佳美 - 自己啓発書は読むな。 〜ドヤされた人１万人。自分に目覚めた人１万人〜](http://443book.tumblr.com/)
+- [林智彦 - 出版大復活](http://shuppan-fukkatsu.info/)
 - [まえぞう、他 - ショートショートアンソロジー モザイク](http://donut-lp01.tumblr.com/)
 - [マキセ ヒロシ - アリアリ・データタワー](http://datatower.tumblr.com/)
 - [初瀬明生 - 止まない霧](http://yamanaikiri.tumblr.com/)
