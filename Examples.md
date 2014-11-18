@@ -36,4 +36,4 @@
 - [新湊まさみ - ものがたり歳時記【2】](http://omimi033.tumblr.com/)
 - [佐山一郎、佐山真理子 - 「花子とアン」のふるさとから](http://hanako.sayamaichiro.com/)
 - [楠樹暖 - 星くずのフラグメンツ 楠樹暖断片集](http://hoshikuzu-no-fragments.tumblr.com/)
-- [西田宗千佳 - ジャーナリスト西田宗千佳の 週刊GetNavi](http://mnishi-getnav-ebook.tumblr.com/)
+- [西田宗千佳 - ジャーナリスト西田宗千佳の週刊GetNavi](http://mnishi-getnav-ebook.tumblr.com/)
