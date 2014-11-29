@@ -20,6 +20,7 @@
 - [倉下忠憲 - アリスの物語](http://alice.rashita.net/)
 - [倉下忠憲 - コンビニ店長のオシゴト 〜個性的なお店の作り方〜](http://conveniencestorebook.tumblr.com/)
 - [倉下忠憲 - Fount of Word -α-](http://fountofword01.tumblr.com/)
+- [倉下忠憲 - ドラッカーに学ぶブログ・マネジメント](http://blogmanagementbydrucker.tumblr.com/)
 - [澤俊之 - 440Hz](http://toshiyukisawa.tumblr.com/)
 - [澤俊之 - 440Hz -1978-](http://440hz-1978.tumblr.com/)
 - [澤俊之 - Apache +(Plus)](http://apacheplus.tumblr.com/)
