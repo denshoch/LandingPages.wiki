@@ -7,6 +7,8 @@
 - [晴海まどか - よもやまクラブシリーズ](http://yomoyamaclub.tumblr.com/)
 - [晴海まどか - 髪の毛探偵 石神くん１ ひとりぼっちの桜の亡霊](http://ishigami1.tumblr.com/)
 - [晴海まどか - 髪の毛探偵 石神くん２ 茶パツおばけの肝だめし](http://ishigami2.tumblr.com/)
+- [晴海まどか - 髪の毛探偵 石神くん３ おかっぱかぐや姫の仮装行列](http://ishigami3.tumblr.com/)
+- [晴海まどか、高橋里英 - ご飯の時間](http://gohannojikan.tumblr.com/)
 - [オスカー・ワイルド、結城浩 - 幸福の王子](http://prince.textfile.org/)
 - [結城浩 - 数学ガールの秘密ノート 式とグラフ](http://note1.textfile.org/)
 - [結城浩 - 数学ガールの秘密ノート 数列の広場](http://note4.textfile.org/)
