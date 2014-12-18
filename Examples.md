@@ -2,6 +2,7 @@
 
 # Narrative
 
+- [稲葉孝太郎 - こちら、駒桜高校将棋部](http://inabakotaro.tumblr.com/)
 - [夜見野レイ - 『天使の街～ハルカ～』](http://haruka.tensi-no-match.info/)
 - [夜見野レイ - 『天使の街～マヨ～』](http://mayo.tensi-no-match.info/)
 - [丸木戸サキ - 旅人、《愚者》　タロット　大アルカナの物語](http://tarot-book-the-fool.tumblr.com/)
