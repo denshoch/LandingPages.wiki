@@ -1,6 +1,7 @@
 でんでんランディングページの導入事例を紹介しています。
 
 # Narrative
+- [皮算積人 - サツジンパンプキンヘッド](http://satsupan.tumblr.com/)
 - [ぎゃふん工房 - 『このホラー映画はなぜおもしろいのか？』](http://lp-horror-movie.gyahunkoubou.com/)
 - [∧ ◆tLHIYOYOBI, シュシュ・ハム, 春マキ - EVIL EYE](http://evileye-aa.tumblr.com/)
 - [稲葉孝太郎 - こちら、駒桜高校将棋部](http://inabakotaro.tumblr.com/)
@@ -38,6 +39,7 @@
 - [稲垣佳美 - 自己啓発書は読むな。 〜ドヤされた人１万人。自分に目覚めた人１万人〜](http://443book.tumblr.com/)
 - [王木亡一朗 - 他人のシュミを笑うな](http://taninnosyumiwo.tumblr.com/)
 - [王木亡一朗 - kappa](http://kappaouki.tumblr.com/)
+- [澤俊之 - Two Years in KDP](http://twoyearsinkdp.tumblr.com/)
 - [澤俊之 - 440Hz:Stray Sheep](http://440hz-straysheep.tumblr.com/)
 - [澤俊之 - 440Hz:B-side Track02](http://440hz-bside-track02.tumblr.com/)
 - [澤俊之 - 440Hz:B-side Track01 Director's Cut](http://440hz-bside-track01.tumblr.com/)
