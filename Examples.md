@@ -40,6 +40,7 @@
 - [王木亡一朗 - 他人のシュミを笑うな](http://taninnosyumiwo.tumblr.com/)
 - [王木亡一朗 - kappa](http://kappaouki.tumblr.com/)
 - [澤俊之 - Two Years in KDP](http://twoyearsinkdp.tumblr.com/)
+- [澤俊之 - 440Days in KDP](http://inkdp.tumblr.com/)
 - [澤俊之 - 440Hz:Stray Sheep](http://440hz-straysheep.tumblr.com/)
 - [澤俊之 - 440Hz:B-side Track02](http://440hz-bside-track02.tumblr.com/)
 - [澤俊之 - 440Hz:B-side Track01 Director's Cut](http://440hz-bside-track01.tumblr.com/)
