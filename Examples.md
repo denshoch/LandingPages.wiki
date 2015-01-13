@@ -9,6 +9,7 @@
 - [夜見野レイ - 『天使の街～ハルカ～』](http://haruka.tensi-no-match.info/)
 - [夜見野レイ - 『天使の街～マヨ～』](http://mayo.tensi-no-match.info/)
 - [丸木戸サキ - 旅人、《愚者》　タロット　大アルカナの物語](http://tarot-book-the-fool.tumblr.com/)
+- [日本独立作家同盟 - 月刊群雛 (GunSu) 2015年 01月号](http://gunsu201501.tumblr.com/)
 - [日本独立作家同盟 - 月刊群雛 (GunSu) 2014年 12月号](http://gunsu201412.tumblr.com/)
 - [日本独立作家同盟 - 月刊群雛 (GunSu) 2014年 11月号](http://gunsu201411.tumblr.com/)
 - [日本独立作家同盟 - 月刊群雛 (GunSu) 2014年 10月号](http://gunsu201410.tumblr.com/)
