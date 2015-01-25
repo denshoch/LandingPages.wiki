@@ -1,6 +1,7 @@
 でんでんランディングページの導入事例を紹介しています。
 
 # Narrative
+- [淡波亮作 - ケプラーズ5213](http://keplers5213.tumblr.com/)
 - [松原なずむ - ヘビー×スモーク×ビタミン](http://heavy-smoak-v.tumblr.com/)
 - [伴阪春兎 - コルネのよく効くお薬](http://tomosakaharuto.tumblr.com/)
 - [皮算積人 - サツジンパンプキンヘッド](http://satsupan.tumblr.com/)
