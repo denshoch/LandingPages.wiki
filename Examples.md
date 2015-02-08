@@ -1,6 +1,7 @@
 でんでんランディングページの導入事例を紹介しています。
 
 # Narrative
+- [和良 拓馬 - ウマが逢う話](http://umagaau.tumblr.com/)
 - [淡波亮作 - ケプラーズ5213](http://keplers5213.tumblr.com/)
 - [松原なずむ - ヘビー×スモーク×ビタミン](http://heavy-smoak-v.tumblr.com/)
 - [伴阪春兎 - コルネのよく効くお薬](http://tomosakaharuto.tumblr.com/)
@@ -35,6 +36,7 @@
 - [詩想舎 - 情報note｜知のパラダイムシフト 2014年11月二号](http://note141102.tumblr.com/)
 - [犬子蓮木 - 白く汚れて冷たく綺麗な](http://white-rage.tumblr.com/)
 - [くみた柑 - 今度君に逢えたら](http://kon-kimi.tumblr.com/)
+- [初瀬明生 - 寵愛の館](http://tyouaino.tumblr.com/)
 - [初瀬明生 - 止まない霧](http://yamanaikiri.tumblr.com/)
 - [初瀬明生 - 赤の軌跡](http://haseakio.tumblr.com/)
 - [初瀬明生 - Fと成りうる者](http://fnariuru.tumblr.com/)
