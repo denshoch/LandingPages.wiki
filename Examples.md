@@ -57,6 +57,7 @@
 - [澤俊之 - Apache +(Plus)](http://apacheplus.tumblr.com/)
 - [澤俊之 - 440Hz -1978-](http://440hz-1978.tumblr.com/)
 - [澤俊之 - 440Hz](http://toshiyukisawa.tumblr.com/)
+- [倉下忠憲 - 書評記事の書き方](http://howtowritebookreview.tumblr.com/)
 - [倉下忠憲 - マシュマロを、もう一つ セルフ・マネジメントのヒント集](http://onmoremarshmallow.tumblr.com/)
 - [倉下忠憲 - ドラッカーに学ぶブログ・マネジメント](http://blogmanagementbydrucker.tumblr.com/)
 - [倉下忠憲 - Fount of Word -α-](http://fountofword01.tumblr.com/)
