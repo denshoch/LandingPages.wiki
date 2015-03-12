@@ -1,6 +1,7 @@
 でんでんランディングページの導入事例を紹介しています。
 
 # Narrative
+- [望月結友 偽尾白 - Cerita Laut](http://cerita-laut.tumblr.com/)
 - [猪原賽 横島一 - ガンロック（１）](http://gunlock-holmes.tumblr.com/)
 - [和良 拓馬 - ウマが逢う話](http://umagaau.tumblr.com/)
 - [淡波亮作 - ケプラーズ5213](http://keplers5213.tumblr.com/)
