@@ -51,6 +51,7 @@
 - [稲垣佳美 - 自己啓発書は読むな。 〜ドヤされた人１万人。自分に目覚めた人１万人〜](http://443book.tumblr.com/)
 - [王木亡一朗 - 他人のシュミを笑うな](http://taninnosyumiwo.tumblr.com/)
 - [王木亡一朗 - kappa](http://kappaouki.tumblr.com/)
+- [澤俊之 - 440Hz:LandLady](http://440hz-landlady.tumblr.com/)
 - [澤俊之 - Two Years in KDP](http://twoyearsinkdp.tumblr.com/)
 - [澤俊之 - 440Days in KDP](http://inkdp.tumblr.com/)
 - [澤俊之 - 440Hz:Stray Sheep](http://440hz-straysheep.tumblr.com/)
