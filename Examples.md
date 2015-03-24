@@ -71,6 +71,7 @@
 - [檜原まり子 - 愛しの人狼 情熱の月暦 コミックバージョン](http://enjugroup.tumblr.com/)
 - [針とら - オレのバイクは対人恐怖症](http://anthrophobia-bike.tumblr.com/)
 - [針とら - あまのじゃくの飼い方](http://how-to-keep-amanojaku.tumblr.com/)
+- [結城浩 - 数学ガールの秘密ノート 微分を追いかけて](http://note5.textfile.org/)
 - [結城浩 - 数学文章作法 推敲編](http://mw2.textfile.org/)
 - [結城浩 - 数学文章作法 基礎編](http://mw1.textfile.org/)
 - [結城浩 - 数学ガールの秘密ノート 数列の広場](http://note4.textfile.org/)
