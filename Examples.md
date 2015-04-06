@@ -1,6 +1,7 @@
 でんでんランディングページの導入事例を紹介しています。
 
 # Narrative
+- [藤崎ほつま - キミのココロについてボクが知っている二、三の事柄](http://hozmafujisaki.tumblr.com/)
 - [望月結友 偽尾白 - Cerita Laut](http://cerita-laut.tumblr.com/)
 - [猪原賽 横島一 - ガンロック（１）](http://gunlock-holmes.tumblr.com/)
 - [和良 拓馬 - ウマが逢う話](http://umagaau.tumblr.com/)
@@ -60,6 +61,7 @@
 - [澤俊之 - Apache +(Plus)](http://apacheplus.tumblr.com/)
 - [澤俊之 - 440Hz -1978-](http://440hz-1978.tumblr.com/)
 - [澤俊之 - 440Hz](http://toshiyukisawa.tumblr.com/)
+- [倉下忠憲 - Evernote豆技50選](http://evernoteteck.tumblr.com/)
 - [倉下忠憲 - 書評記事の書き方](http://howtowritebookreview.tumblr.com/)
 - [倉下忠憲 - マシュマロを、もう一つ セルフ・マネジメントのヒント集](http://onmoremarshmallow.tumblr.com/)
 - [倉下忠憲 - ドラッカーに学ぶブログ・マネジメント](http://blogmanagementbydrucker.tumblr.com/)
