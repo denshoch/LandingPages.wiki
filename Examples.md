@@ -1,6 +1,9 @@
 でんでんランディングページの導入事例を紹介しています。
 
 # Narrative
+- [水上基地 - 現代語訳　言志四録　完全版](http://gendaigoyakucomp.tumblr.com/)
+- [水上基地 - 要約　武士道](http://yoyakubushido.tumblr.com/)
+- [水上基地 - 要約　学問のすすめ](http://gakumonn.tumblr.com/)
 - [藤崎ほつま - キミのココロについてボクが知っている二、三の事柄](http://hozmafujisaki.tumblr.com/)
 - [望月結友 偽尾白 - Cerita Laut](http://cerita-laut.tumblr.com/)
 - [猪原賽 横島一 - ガンロック（１）](http://gunlock-holmes.tumblr.com/)
