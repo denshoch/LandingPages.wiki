@@ -1,6 +1,7 @@
 でんでんランディングページの導入事例を紹介しています。
 
 # Narrative
+- [さとうまきこ - 絵にかくとへんな家](http://enikakuto-henna-ie.tumblr.com/)
 - [水上基地 - 現代語訳　言志四録　完全版](http://gendaigoyakucomp.tumblr.com/)
 - [水上基地 - 要約　武士道](http://yoyakubushido.tumblr.com/)
 - [水上基地 - 要約　学問のすすめ](http://gakumonn.tumblr.com/)
