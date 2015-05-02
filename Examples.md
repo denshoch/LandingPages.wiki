@@ -1,6 +1,7 @@
 でんでんランディングページの導入事例を紹介しています。
 
 # Narrative
+- [竹中越前守樫家 - 瓜子姫](http://takenaka-echizen.tumblr.com/)
 - [岩澤豆樹 - 姉の中二病喫茶が潰れそう](http://chu2byo-kissa.tumblr.com/)
 - [さとうまきこ - 絵にかくとへんな家](http://enikakuto-henna-ie.tumblr.com/)
 - [水上基地 - 現代語訳　言志四録　完全版](http://gendaigoyakucomp.tumblr.com/)
