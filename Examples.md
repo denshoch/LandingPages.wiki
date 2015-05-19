@@ -1,6 +1,8 @@
 でんでんランディングページの導入事例を紹介しています。
 
 # Narrative
+- [身を尽くす会 - 澪標　2015年04月号](http://miotsukushi1504.tumblr.com/)
+- [くにさきたすく - 空論オンパレード](http://kuron-onparade.tumblr.com/)
 - [くにさきたすく - ポンコツ×ショート](http://ponkotsu-short.tumblr.com/)
 - [竹中越前守樫家 - 瓜子姫](http://takenaka-echizen.tumblr.com/)
 - [岩澤豆樹 - 姉の中二病喫茶が潰れそう](http://chu2byo-kissa.tumblr.com/)
