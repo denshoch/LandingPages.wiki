@@ -1,6 +1,9 @@
 でんでんランディングページの導入事例を紹介しています。
 
 # Narrative
+- [ぐらんこ。 - 病弱ロリ魔王の復帰第一歩は院内学級の制覇から？とかいうのはいろいろ間違っていてまじチラ裏](http://grankoyan.tumblr.com/)
+- [瓜 ◆BoarXY2WQo - AA 北欧　神様ばなし](http://norsemyth-aa.tumblr.com/)
+- [身を尽くす会 - 澪標　2015年06月号](http://miotsukushi1506.tumblr.com/)
 - [身を尽くす会 - 澪標　2015年04月号](http://miotsukushi1504.tumblr.com/)
 - [くにさきたすく - 空論オンパレード](http://kuron-onparade.tumblr.com/)
 - [くにさきたすく - ポンコツ×ショート](http://ponkotsu-short.tumblr.com/)
