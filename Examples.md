@@ -1,6 +1,7 @@
 でんでんランディングページの導入事例を紹介しています。
 
 # Narrative
+- [吉岡　梅 - 忍者ぴよ影　オダーラ城のナゾ](http://piyokage-odara.tumblr.com/)
 - [妖怪系オンリーイベント【妖怪卸河岸】公式WEB](http://yokaioroshigashi.tumblr.com/) 
 - [readmaster - シゴトが生まれる真実の瞬間](http://shigotosyunkan.tumblr.com/)
 - [ぐらんこ。 - 病弱ロリ魔王の復帰第一歩は院内学級の制覇から？とかいうのはいろいろ間違っていてまじチラ裏](http://grankoyan.tumblr.com/)
