@@ -1,6 +1,8 @@
 でんでんランディングページの導入事例を紹介しています。
 
 # Narrative
+- [妖怪系オンリーイベント【妖怪卸河岸】公式WEB](http://yokaioroshigashi.tumblr.com/) 
+- [readmaster - シゴトが生まれる真実の瞬間](http://shigotosyunkan.tumblr.com/)
 - [ぐらんこ。 - 病弱ロリ魔王の復帰第一歩は院内学級の制覇から？とかいうのはいろいろ間違っていてまじチラ裏](http://grankoyan.tumblr.com/)
 - [瓜 ◆BoarXY2WQo - AA 北欧　神様ばなし](http://norsemyth-aa.tumblr.com/)
 - [身を尽くす会 - 澪標　2015年06月号](http://miotsukushi1506.tumblr.com/)
@@ -27,6 +29,7 @@
 - [夜見野レイ - 『天使の街～ハルカ～』](http://haruka.tensi-no-match.info/)
 - [夜見野レイ - 『天使の街～マヨ～』](http://mayo.tensi-no-match.info/)
 - [丸木戸サキ - 旅人、《愚者》　タロット　大アルカナの物語](http://tarot-book-the-fool.tumblr.com/)
+- [日本独立作家同盟 - 月刊群雛 (GunSu) 2015年 07月号](http://gunsu201507.tumblr.com/)
 - [日本独立作家同盟 - 月刊群雛 (GunSu) 2015年 06月号](http://gunsu201506.tumblr.com/)
 - [日本独立作家同盟 - 月刊群雛 (GunSu) 2015年 05月号](http://gunsu201505.tumblr.com/)
 - [日本独立作家同盟 - 月刊群雛 (GunSu) 2015年 04月号](http://gunsu201504.tumblr.com/)
