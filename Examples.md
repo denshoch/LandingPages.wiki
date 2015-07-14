@@ -71,6 +71,7 @@
 - [まえぞう、他 - ショートショートアンソロジー モザイク](http://donut-lp01.tumblr.com/)
 - [林智彦 - 出版大復活](http://shuppan-fukkatsu.info/)
 - [稲垣佳美 - 自己啓発書は読むな。 〜ドヤされた人１万人。自分に目覚めた人１万人〜](http://443book.tumblr.com/)
+- [王木亡一朗 - ティアドロップ TEARDROP](http://teardrop4.tumblr.com/)
 - [王木亡一朗 - 他人のシュミを笑うな](http://taninnosyumiwo.tumblr.com/)
 - [王木亡一朗 - kappa](http://kappaouki.tumblr.com/)
 - [澤俊之 - 440Hz:LandLady](http://440hz-landlady.tumblr.com/)
