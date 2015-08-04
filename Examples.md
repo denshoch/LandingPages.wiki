@@ -1,6 +1,7 @@
 でんでんランディングページの導入事例を紹介しています。
 
 # Narrative
+- [Patricia C. Wrede, 神楽坂らせん, 米田淳一 - ファンタジー世界構築のための質問リスト〈完全版〉](http://fwbqj.tumblr.com/)
 - [readmaster - シゴトが生まれる真実の瞬間](http://shigotosyunkan.tumblr.com/)
 - [吉岡　梅 - 忍者ぴよ影　オダーラ城のナゾ](http://piyokage-odara.tumblr.com/)
 - [妖怪系オンリーイベント【妖怪卸河岸】公式WEB](http://yokaioroshigashi.tumblr.com/) 
