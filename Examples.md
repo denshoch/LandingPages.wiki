@@ -1,6 +1,7 @@
 でんでんランディングページの導入事例を紹介しています。
 
 # Narrative
+- [大辺璃 紗季（恵方巻きコルネ） 日本鬼子ぷろじぇくと -【妖艶々舞 弐の舞】日本鬼子四周年記念アンソロジー](http://youen2.tumblr.com/)
 - [Patricia C. Wrede, 神楽坂らせん, 米田淳一 - ファンタジー世界構築のための質問リスト〈完全版〉](http://fwbqj.tumblr.com/)
 - [readmaster - シゴトが生まれる真実の瞬間](http://shigotosyunkan.tumblr.com/)
 - [吉岡　梅 - 忍者ぴよ影　オダーラ城のナゾ](http://piyokage-odara.tumblr.com/)
@@ -100,6 +101,7 @@
 - [檜原まり子 - 愛しの人狼 情熱の月暦 コミックバージョン](http://enjugroup.tumblr.com/)
 - [針とら - オレのバイクは対人恐怖症](http://anthrophobia-bike.tumblr.com/)
 - [針とら - あまのじゃくの飼い方](http://how-to-keep-amanojaku.tumblr.com/)
+- [結城浩 - 暗号技術入門 第3版 秘密の国のアリス](http://cr.textfile.org/)
 - [結城浩 - 数学ガールの秘密ノート 丸い三角関数](http://note3.textfile.org/)
 - [結城浩 - 数学ガールの秘密ノート 整数で遊ぼう](http://note2.textfile.org/)
 - [結城浩 - 数学ガールの秘密ノート 微分を追いかけて](http://note5.textfile.org/)
