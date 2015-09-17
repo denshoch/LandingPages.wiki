@@ -1,6 +1,9 @@
 でんでんランディングページの導入事例を紹介しています。
 
 # Narrative
+- [ぐらんこ。 - はじめての『異世界トリップ』入門](http://firstripguide.tumblr.com/)
+- [藍上 踊, 飛沫, 壱原 - Farewell, My Sister 兄チャマをめぐる冒険／Kiss the Hereafter](http://ckitidle.tumblr.com/)
+- [FunnyCreative - アーマードール・アライブⅠ 死せる英雄と虚飾の悪](http://armordollalivepr.tumblr.com/)
 - [大辺璃 紗季（恵方巻きコルネ） 日本鬼子ぷろじぇくと -【妖艶々舞 弐の舞】日本鬼子四周年記念アンソロジー](http://youen2.tumblr.com/)
 - [Patricia C. Wrede, 神楽坂らせん, 米田淳一 - ファンタジー世界構築のための質問リスト〈完全版〉](http://fwbqj.tumblr.com/)
 - [readmaster - シゴトが生まれる真実の瞬間](http://shigotosyunkan.tumblr.com/)
@@ -36,6 +39,7 @@
 - [夜見野レイ - 『天使の街～ハルカ～』](http://haruka.tensi-no-match.info/)
 - [夜見野レイ - 『天使の街～マヨ～』](http://mayo.tensi-no-match.info/)
 - [丸木戸サキ - 旅人、《愚者》　タロット　大アルカナの物語](http://tarot-book-the-fool.tumblr.com/)
+- [日本独立作家同盟 - 月刊群雛 (GunSu) 2015年 09月号](http://gunsu201509.tumblr.com/)
 - [日本独立作家同盟 - 月刊群雛 (GunSu) 2015年 08月号](http://gunsu201508.tumblr.com/)
 - [日本独立作家同盟 - 月刊群雛 (GunSu) 2015年 07月号](http://gunsu201507.tumblr.com/)
 - [日本独立作家同盟 - 月刊群雛 (GunSu) 2015年 06月号](http://gunsu201506.tumblr.com/)
@@ -67,6 +71,7 @@
 - [詩想舎 - 情報note｜知のパラダイムシフト 2014年11月二号](http://note141102.tumblr.com/)
 - [犬子蓮木 - 白く汚れて冷たく綺麗な](http://white-rage.tumblr.com/)
 - [くみた柑 - 今度君に逢えたら](http://kon-kimi.tumblr.com/)
+- [初瀬明生 - ヴィランズ 悪役たちの物語](http://villansakuyaku.tumblr.com/)
 - [初瀬明生 - 寵愛の館](http://tyouaino.tumblr.com/)
 - [初瀬明生 - 止まない霧](http://yamanaikiri.tumblr.com/)
 - [初瀬明生 - 赤の軌跡](http://haseakio.tumblr.com/)
