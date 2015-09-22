@@ -1,6 +1,7 @@
 でんでんランディングページの導入事例を紹介しています。
 
 # Narrative
+- [水瀬ハルキ - 銀幕の声](http://screenvoice.tumblr.com/)
 - [ぐらんこ。 - はじめての『異世界トリップ』入門](http://firstripguide.tumblr.com/)
 - [藍上 踊, 飛沫, 壱原 - Farewell, My Sister 兄チャマをめぐる冒険／Kiss the Hereafter](http://ckitidle.tumblr.com/)
 - [FunnyCreative - アーマードール・アライブⅠ 死せる英雄と虚飾の悪](http://armordollalivepr.tumblr.com/)
