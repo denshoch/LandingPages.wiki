@@ -1,6 +1,7 @@
 でんでんランディングページの導入事例を紹介しています。
 
 # Narrative
+- [徒川ニナ - ハロー・マイ・ロンリー・プラネット](http://hellomylonely.tumblr.com/)
 - [馬野ミキ,白昼社 - 子供の晩年 馬野ミキ第一詩集](http://manomiki01.tumblr.com/)
 - [弍杏, 小鳥遊 - 文中の（　　）にあてはまる文字を入れなさい](http://bunhchukakko.tumblr.com/)
 - [水瀬ハルキ - 銀幕の声](http://screenvoice.tumblr.com/)
