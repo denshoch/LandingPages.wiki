@@ -69,6 +69,7 @@
 - [久保田智司 - すきま](http://sukimanomamono.tumblr.com/)
 - [久保田智司 - 忘却堂](http://boukyaku-dou.tumblr.com/)
 - [小寺信良、西田宗千佳 - 小寺・西田の「金曜ランチビュッフェ」](http://friday-lunchbuffet.tumblr.com/)
+- [西田宗千佳 - ネットフリックスの時代](http://mnishi-ageofnetflix.tumblr.com/)
 - [西田宗千佳 - ジャーナリスト西田宗千佳の週刊GetNavi](http://mnishi-getnav-ebook.tumblr.com/)
 - [楠樹暖 - 星くずのフラグメンツ 楠樹暖断片集](http://hoshikuzu-no-fragments.tumblr.com/)
 - [佐山一郎 - 闘技場の人](http://tougijo.tumblr.com/)
