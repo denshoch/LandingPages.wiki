@@ -124,6 +124,7 @@
 - [オスカー・ワイルド、結城浩 - 幸福の王子](http://prince.textfile.org/)
 - [晴海まどか、楢野葉、これこ、笹原祥太郎、山田宗太朗 - ５ ―ファイブ― ［アンソロジー短編集］ わーくしょっぷ](http://workshop-anthology-4.tumblr.com/)
 - [晴海まどか、楢野葉、これこ、笹原祥太郎、山田宗太朗 - 卒業 ［アンソロジー短編集］ わーくしょっぷ](http://workshop-anthology-5.tumblr.com/)
+- [晴海まどか、高橋里英 - 主役じゃなかった彼に捧げるささやかな悪意の日記](http://syuyakujanaikare.tumblr.com/)
 - [晴海まどか、高橋里英 - ご飯の時間](http://gohannojikan.tumblr.com/)
 - [晴海まどか - 君には傘がよく似合う](http://short-stories-3.tumblr.com/)
 - [晴海まどか - エス・エス・エス](http://sing-shout-suomi.tumblr.com/)
