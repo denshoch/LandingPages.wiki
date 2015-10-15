@@ -1,6 +1,7 @@
 でんでんランディングページの導入事例を紹介しています。
 
 # Narrative
+- [泉由良 - さよなら楓ちゃん](http://byebye-kaede.tumblr.com/)
 - [徒川ニナ - ハロー・マイ・ロンリー・プラネット](http://hellomylonely.tumblr.com/)
 - [馬野ミキ,白昼社 - 子供の晩年 馬野ミキ第一詩集](http://manomiki01.tumblr.com/)
 - [双星たかはる - アウラン＜１＞ 詩歌集](http://amhran001.tumblr.com/)
