@@ -1,8 +1,8 @@
 でんでんランディングページの導入事例を紹介しています。
 
 # Narrative
-- [神楽坂らせん -　あいどる・とーく](http://idletalkbook.tumblr.com/)
-- [神楽坂らせん -　マトリョシカ](http://maddoc8823.tumblr.com/)
+- [神楽坂らせん - あいどる・とーく](http://idletalkbook.tumblr.com/)
+- [神楽坂らせん - マトリョシカ](http://maddoc8823.tumblr.com/)
 - [泉由良 - さよなら楓ちゃん](http://byebye-kaede.tumblr.com/)
 - [徒川ニナ - ハロー・マイ・ロンリー・プラネット](http://hellomylonely.tumblr.com/)
 - [馬野ミキ,白昼社 - 子供の晩年 馬野ミキ第一詩集](http://manomiki01.tumblr.com/)
