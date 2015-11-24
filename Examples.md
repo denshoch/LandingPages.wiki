@@ -1,6 +1,8 @@
 でんでんランディングページの導入事例を紹介しています。
 
 # Narrative
+- [伊藤なむあひ - 少年幻想譚](http://syonengensou.tumblr.com/)
+- [神楽坂らせん - 秀丸で傑作を書く！！①](http://hidehon1.tumblr.com/)
 - [神楽坂らせん - あいどる・とーく](http://idletalkbook.tumblr.com/)
 - [神楽坂らせん - マトリョシカ](http://maddoc8823.tumblr.com/)
 - [泉由良 - さよなら楓ちゃん](http://byebye-kaede.tumblr.com/)
@@ -133,6 +135,7 @@
 - [晴海まどか、楢野葉、これこ、笹原祥太郎、山田宗太朗 - 卒業 ［アンソロジー短編集］ わーくしょっぷ](http://workshop-anthology-5.tumblr.com/)
 - [晴海まどか、高橋里英 - 主役じゃなかった彼に捧げるささやかな悪意の日記](http://syuyakujanaikare.tumblr.com/)
 - [晴海まどか、高橋里英 - ご飯の時間](http://gohannojikan.tumblr.com/)
+- [晴海まどか - ギソウクラブ](http://gisoclub.tumblr.com/)
 - [晴海まどか - 君には傘がよく似合う](http://short-stories-3.tumblr.com/)
 - [晴海まどか - エス・エス・エス](http://sing-shout-suomi.tumblr.com/)
 - [晴海まどか - 髪の毛探偵 石神くん３ おかっぱかぐや姫の仮装行列](http://ishigami3.tumblr.com/)
