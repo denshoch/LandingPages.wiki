@@ -1,6 +1,7 @@
 でんでんランディングページの導入事例を紹介しています。
 
 # Narrative
+- [矢樹純 - 或る集落の●](http://ausyuurakunomaru.tumblr.com/)
 - [伊藤なむあひ - 少年幻想譚](http://syonengensou.tumblr.com/)
 - [神楽坂らせん - 秀丸で傑作を書く！！①](http://hidehon1.tumblr.com/)
 - [神楽坂らせん - あいどる・とーく](http://idletalkbook.tumblr.com/)
