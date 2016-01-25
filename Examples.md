@@ -1,6 +1,8 @@
 でんでんランディングページの導入事例を紹介しています。
 
 # Narrative
+- [彩郎 - クラウド時代の思考ツールWorkFlowy入門](http://cloud-workflowy.tumblr.com/)
+- [茶渡エイジ - マリアクロエ　警視庁公安１３課『限界集落燼滅係』](http://cooltidalwavetimemachine.tumblr.com/)
 - [矢樹純 - 或る集落の●](http://ausyuurakunomaru.tumblr.com/)
 - [伊藤なむあひ - 少年幻想譚](http://syonengensou.tumblr.com/)
 - [神楽坂らせん - 秀丸で傑作を書く！！①](http://hidehon1.tumblr.com/)
