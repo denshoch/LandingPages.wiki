@@ -1,6 +1,8 @@
 でんでんランディングページの導入事例を紹介しています。
 
 # Narrative
+- [ヘリベマルヲ - 悪魔とドライヴ](http://devil-gate-drive-by-maruo-heribe.tumblr.com/)
+- [ヘリベマルヲ - ガラスの泡](http://the-glass-bubble.tumblr.com/) ※開発中バージョン
 - [彩郎 - クラウド時代の思考ツールWorkFlowy入門](http://cloud-workflowy.tumblr.com/)
 - [茶渡エイジ - マリアクロエ　警視庁公安１３課『限界集落燼滅係』](http://cooltidalwavetimemachine.tumblr.com/)
 - [矢樹純 - 或る集落の●](http://ausyuurakunomaru.tumblr.com/)
@@ -146,4 +148,3 @@
 - [晴海まどか - 髪の毛探偵 石神くん１ ひとりぼっちの桜の亡霊](http://ishigami1.tumblr.com/)
 - [晴海まどか - よもやまクラブシリーズ](http://yomoyamaclub.tumblr.com/)
 - [晴海まどか - 明日が雨でも晴れでも](http://suny-or-rainy.tumblr.com/)
-- [ヘリベマルヲ - ガラスの泡](http://the-glass-bubble.tumblr.com/) ※開発中バージョン
